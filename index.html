@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поликлиника — учётная система</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Поликлиника — учётная система</h1>
+        <p>Приложение для Windows: пациенты, врачи, запись на приём, расписание и база данных. Разграничение прав по ролям.</p>
+    </header>
+
+    <main>
+        <section class="block">
+            <h2>Зачем это нужно?</h2>
+            <p>В небольшой поликлинике учёт пациентов удобно вести в электронном виде: регистратура записывает на приём, врач видит своё расписание, администратор управляет пользователями и справочниками.</p>
+        </section>
+
+        <section class="block">
+            <h2>Скриншоты</h2>
+            <div class="gallery">
+                <figure>
+                    <img src="images/sk1.png" alt="Окно авторизации">
+                    <figcaption>Вход: программа определяет роль пользователя</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/sk2.png" alt="Главное окно — администратор">
+                    <figcaption>Главное окно под администратором</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/sk3.png" alt="Приёмы">
+                    <figcaption>Приёмы: запись, статусы, жалобы</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/sk4.png" alt="Расписание">
+                    <figcaption>Расписание врачей: время, кабинет, корпус</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/sk5.png" alt="Пользователи">
+                    <figcaption>Управление пользователями и ролями</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="block">
+            <h2>Видео</h2>
+            <video controls width="640" poster="images/sk2.png">
+                <source src="video.mp4" type="video/mp4">
+            </video>
+            <p>Демонстрация работы приложения: вход под разными ролями, запись на приём, расписание.</p>
+        </section>
+
+        <section class="block">
+            <h2>Функции программы</h2>
+
+            <button onclick="showDetail('f1')">Авторизация и роли →</button>
+            <button onclick="showDetail('f2')">Запись на приём →</button>
+            <button onclick="showDetail('f3')">Расписание врачей →</button>
+            <button onclick="showDetail('f4')">Справочники →</button>
+
+            <div id="f1" class="detail" style="display:none;">
+                Вход по логину и паролю. Программа определяет роль пользователя —
+                администратор, врач или регистратура — и показывает только те разделы,
+                которые ему доступны.
+            </div>
+            <div id="f2" class="detail" style="display:none;">
+                Регистрация приёма: выбор пациента и врача, дата и время, жалобы,
+                статус (назначен, завершён, отменён). Кабинет подставляется
+                автоматически по расписанию врача на текущий день.
+            </div>
+            <div id="f3" class="detail" style="display:none;">
+                Расписание приёма: дни недели, время начала и окончания, кабинет,
+                этаж и корпус. Врач видит только своё расписание.
+            </div>
+            <div id="f4" class="detail" style="display:none;">
+                Ведение справочников: пациенты, врачи и их специализации,
+                диагнозы, кабинеты. Все данные хранятся в базе данных.
+            </div>
+        </section>
+
+        <section class="block">
+            <h2>Технологии</h2>
+            <p>C#, Windows Forms, база данных Microsoft Access, SQL-запросы с объединением таблиц.</p>
+        </section>
+
+        <section class="block qr">
+            <h2>QR-код</h2>
+            <p>Сканируй — и открой эту страницу.</p>
+            <img src="images/qr.png" alt="QR-код" style="width:200px;">
+        </section>
+    </main>
+
+</body>
+</html>
